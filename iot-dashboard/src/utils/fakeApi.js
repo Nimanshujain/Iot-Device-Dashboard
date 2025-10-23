@@ -1,0 +1,5 @@
+export const getDevices = () => ([
+  { id: 1, name: "Device A", status: true },
+  { id: 2, name: "Device B", status: true },
+  { id: 3, name: "Device C", status: false },
+]);
